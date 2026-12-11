@@ -1,4 +1,4 @@
-package com.algaworks.algashop.insights.infrastructure;
+package com.algaworks.algashop.insights.infrastructure.persistence;
 
 import com.algaworks.algashop.insights.application.insights.InsightsQueryService;
 import com.algaworks.algashop.insights.application.insights.TopSellingProductOutput;
